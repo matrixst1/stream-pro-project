@@ -1,0 +1,12 @@
+# Python virtual environment (users create their own — see README)
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# OS files
+.DS_Store
